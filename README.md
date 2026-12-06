@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/toandmdev/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/toandmdev/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A checkers (English draughts) engine in under 4 KB of Python. `main.py` is an lzma-packed
+A checkers (English draughts) engine in under 4 KB of plain Python. `main.py` is an
 alpha-beta search: bitboards, iterative deepening to a fixed node budget (no clock),
 a transposition table, history ordering, forced-capture extension, the 40-ply no-capture
 draw rule inside the search, and a piece-square plus trade-down evaluation.
